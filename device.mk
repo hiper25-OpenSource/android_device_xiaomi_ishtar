@@ -26,6 +26,13 @@ PRODUCT_PACKAGES += \
     SystemUIOverlayIshtar \
     WifiResIshtar
 
+# Parts
+PRODUCT_PACKAGES += \
+    XiaomiIshtarParts
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/init/init.ishtar.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.ishtar.rc
+
 # PowerShare
 $(call soong_config_set,lineage_powershare,powershare_path,/sys/class/qcom-battery/reverse_chg_mode)
 PRODUCT_PACKAGES += \

@@ -1,0 +1,10 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+on property:persist.sys.camera.aperture=1.9
+    setprop persist.vendor.camera.manualApertureFnumber 1.9
+
+on property:persist.sys.camera.aperture=4.0
+    setprop persist.vendor.camera.manualApertureFnumber 4.0
