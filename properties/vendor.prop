@@ -1,2 +1,5 @@
 # Fingerprint
 persist.vendor.fingerprint.sensor_location=720|2541|123
+
+# NFC
+ro.vendor.se.chip.model=ST54K

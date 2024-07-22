@@ -9,5 +9,13 @@ persist.sys.miui_resolution=1440x3200
 persist.vendor.sys.fp.fod.location.X_Y=597,2418
 persist.vendor.sys.fp.fod.size.width_height=246,246
 
+# NFC
+ro.hardware.nfc=ST_NFC
+ro.vendor.nfc.repair=1
+ro.vendor.nfc.dispatch_optim=1
+ro.vendor.nfc.wallet_fusion=1
+ro.vendor.nfc.secure_display_optim=1
+ro.vendor.nfc.mitouch=1
+
 # USB
 vendor.usb.product_string=Xiaomi 13 Ultra
