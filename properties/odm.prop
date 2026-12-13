@@ -1,6 +1,9 @@
 # Bluetooth
 bluetooth.device.default_name=Xiaomi 13 Ultra
 
+# Camera
+persist.vendor.camera.IsVariableApertureSupported=true
+
 # Display
 vendor.display.disable_3d_adaptive_tm=0
 persist.sys.miui_resolution=1440x3200

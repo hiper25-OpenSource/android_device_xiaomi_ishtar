@@ -15,7 +15,7 @@ PRODUCT_COPY_FILES += \
 
 # Camera
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/config/media_profiles_nuwa.xml:$(TARGET_COPY_OUT_ODM)/etc/media_profiles_nuwa.xml
+    $(LOCAL_PATH)/config/media_profiles_ishtar.xml:$(TARGET_COPY_OUT_ODM)/etc/media_profiles_ishtar.xml
 
 # Overlay
 PRODUCT_PACKAGES += \
