@@ -1,1 +1,6 @@
 allow hal_camera_default stmvl53l5_device:chr_file rw_file_perms;
+hal_server_domain(hal_camera_default, hal_quickcamera)
+allow hal_camera_default sysfs_dmabuf_stats:dir { read open search };
+allow hal_camera_default sysfs_dmabuf_stats:file { read open getattr };
+allow hal_camera_default vendor_sysfs_kgsl:lnk_file read;
+add_service(hal_camera_default, hal_camera_aon_service)
