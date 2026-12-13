@@ -17,27 +17,14 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/config/media_profiles_nuwa.xml:$(TARGET_COPY_OUT_ODM)/etc/media_profiles_nuwa.xml
 
-# eUICC
-PRODUCT_PACKAGES += \
-    XiaomiEuicc
-
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/config/permissions/privapp-permissions-euiccgoogle.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp-permissions-euiccgoogle.xml \
-    frameworks/native/data/etc/android.hardware.telephony.euicc.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/android.hardware.telephony.euicc.xml
-
-# Init
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/init/init.nuwa.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.nuwa.rc \
-
 # Overlay
 PRODUCT_PACKAGES += \
-    ApertureOverlayNuwa \
-    EuiccResNuwa \
-    FrameworkResOverlayNuwa \
-    SettingsOverlayNuwa \
-    SettingsProviderResNuwa \
-    SystemUIOverlayNuwa \
-    WifiResNuwa
+    ApertureOverlayIshtar \
+    FrameworkResOverlayIshtar \
+    SettingsOverlayIshtar \
+    SettingsProviderResIshtar \
+    SystemUIOverlayIshtar \
+    WifiResIshtar
 
 # PowerShare
 $(call soong_config_set,lineage_powershare,powershare_path,/sys/class/qcom-battery/reverse_chg_mode)
@@ -49,4 +36,4 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
 # Inherit from the proprietary version
-$(call inherit-product, vendor/xiaomi/nuwa/nuwa-vendor.mk)
+$(call inherit-product, vendor/xiaomi/ishtar/ishtar-vendor.mk)

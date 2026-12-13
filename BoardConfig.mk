@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/xiaomi/nuwa
+DEVICE_PATH := device/xiaomi/ishtar
 
 # Inherit from xiaomi sm8550-common
 include device/xiaomi/sm8550-common/BoardConfigCommon.mk
@@ -16,7 +16,10 @@ TARGET_SCREEN_DENSITY := 560
 BOARD_VENDOR_KERNEL_MODULES_LOAD += \
 	cs35l41_dlkm.ko \
 	goodix_fod.ko \
-	fts_touch_spi.ko
+	fts_touch_spi.ko \
+	qcom_pm8008-regulator.ko \
+	stmvl53l5.ko \
+	wl2866d.ko
 
 BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD += \
 	fts_touch_spi.ko
@@ -33,5 +36,4 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/properties/vendor.prop
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
 # Inherit from the proprietary version
-include vendor/xiaomi/nuwa/BoardConfigVendor.mk
-
+include vendor/xiaomi/ishtar/BoardConfigVendor.mk

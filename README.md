@@ -1,24 +1,20 @@
 Copyright (C) 2025 The LineageOS Project
 
-Device configuration for Xiaomi 13 Pro
+Device configuration for Xiaomi 13 Ultra
 =========================================
 
-The Xiaomi 13 Pro (codenamed _"nuwa"_) is a high-end smartphone from Xiaomi.
+The Xiaomi 13 Ultra (codenamed _"ishtar"_) is a flagship smartphone from Xiaomi.
 
-It was released in Decenber 2022.
+It was released in April 2023.
 
 ## Device specifications
 
 Basic   | Spec Sheet
 -------:|:-------------------------
 Platform | Snapdragon® 8 Gen 2 (SM8550)
-RAM & Storage | 128GB/8GB RAM, 256GB/8GB RAM, 256GB/12GB RAM, 512GB/12GB RAM
+RAM & Storage | 256GB/12GB RAM, 512GB/16GB RAM, 1TB/16GB RAM
 Shipped Android Version | Android 13
-Battery | Li-Po 4820 mAh, non-removable
+Battery | Li-Po 5000 mAh, non-removable
 Display | 6.73″, LTPO 120Hz, 3200x1440 (~ 522 ppi)
-Rear camera | 50MP wide, 50MP ultra wide, 50MP telephoto
+Rear camera | 50MP wide (variable f/1.9-f/4.0), 50MP ultra wide, 50MP 3.2x telephoto, 50MP 5x periscope telephoto
 Front camera | 32MP in-display
-
-## Device picture
-
-![Xiaomi 13 Pro](https://cdn.cnbj1.fds.api.mi-img.com/product-images/xiaomi13pro5r9luc/specs/4025.png "Xiaomi 13 Pro")
