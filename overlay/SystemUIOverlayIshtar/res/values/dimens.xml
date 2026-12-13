@@ -20,10 +20,11 @@
     <dimen name="status_bar_header_height_keyguard">@*android:dimen/status_bar_height</dimen>
 
     <!-- the padding on the top of the statusbar (usually 0) -->
-    <dimen name="status_bar_padding_top">24.0px</dimen>
-    
-    <!-- Adjust the icon padding in status bar for rounded corners. -->
-    <dimen name="rounded_corner_content_padding">72.0px</dimen>
+    <dimen name="status_bar_padding_top">0dp</dimen>
+
+    <!-- Adjust the icon padding in status bar for rounded corners (literal px,
+         since RRO @*android references resolve to un-overlaid base 8dp). -->
+    <dimen name="rounded_corner_content_padding">76.0px</dimen>
 
     <!-- Pixel pitch of the device. um/px -->
     <item name="pixel_pitch" format="float" type="dimen">48.71</item>
