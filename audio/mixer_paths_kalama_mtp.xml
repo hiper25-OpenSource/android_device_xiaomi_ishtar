@@ -582,11 +582,17 @@
     </path>
 
     <path name="handset">
-        <ctl name="T PCM Source" value="ASP" />
-        <ctl name="T ASP TX1 Source" value="ASPRX1" />
-        <ctl name="T ASPTX Ref" value="Ref" />
-        <ctl name="T AMP Enable Switch" value="1" />
-        <ctl name="T AMP PCM Gain" value="5" />
+        <ctl name="RX_EAR Mode" value="ON" />
+        <ctl name="RX_MACRO RX2 MUX" value="AIF2_PB" />
+        <ctl name="RX_CDC_DMA_RX_0 Channels" value="One" />
+        <ctl name="RX INT0_1 MIX1 INP0" value="RX2" />
+        <ctl name="RX INT0 DEM MUX" value="CLSH_DSM_OUT" />
+        <ctl name="RX_COMP1 Switch" value="0" />
+        <ctl name="RX_COMP2 Switch" value="0" />
+        <ctl name="EAR_RDAC Switch" value="1" />
+        <ctl name="RDAC3_MUX" value="RX1" />
+        <ctl name="RX_RX0 Digital Volume" value="84" />
+        <ctl name="EAR PA GAIN" value="G_6_DB" />
     </path>
 
     <path name="handset-vbat">
