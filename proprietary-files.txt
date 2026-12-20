@@ -1457,7 +1457,7 @@ odm/lib64/hw/fingerprint.goodix_fod.so:odm/lib64/hw/fingerprint.goodix_fod.defau
 odm/lib64/libgf_hal.so
 
 # NFC
-odm/etc/libnfc-nci.conf
+odm/etc/libnfc-nci.conf:odm/etc/libnfc-nci-st.conf
 
 # QVR configs
 vendor/etc/qvr/cfg/519/0/65536/mtpkailua.txt
