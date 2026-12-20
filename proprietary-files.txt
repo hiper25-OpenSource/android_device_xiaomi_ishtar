@@ -1153,7 +1153,6 @@ odm/lib64/libxmi_high_dynamic_range.so
 odm/lib64/libxmi_high_dynamic_range_cdsp.so
 odm/lib64/libxmi_slow_motion_mein.so
 odm/lib64/libxmi_slow_motion_triger.so
-odm/lib64/sqlite3.so;MODULE_SUFFIX=_odm
 odm/lib64/vendor.qti.hardware.camera.aon-service-impl.so
 odm/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
 odm/lib64/vendor.xiaomi.hardware.bgservice@1.0-impl.so

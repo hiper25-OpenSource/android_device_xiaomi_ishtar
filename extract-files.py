@@ -30,16 +30,14 @@ namespace_imports = [
     'vendor/xiaomi/sm8550-common',
 ]
 
-def lib_fixup_odm_suffix(lib: str, partition: str, *args, **kwargs):
-    return f'{lib}_odm' if partition in ('odm', 'vendor') else None
-
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
-    'sqlite3': lib_fixup_odm_suffix,
     libs_proto_3_9_1: lib_fixup_vendorcompat,
 }
 
 blob_fixups: blob_fixups_user_type = {
+    'odm/lib64/com.xiaomi.immunesystem.so': blob_fixup()
+        .replace_needed('sqlite3.so', 'libsqlite.so'),
     (
         'odm/etc/camera/enhance_motiontuning.xml',
         'odm/etc/camera/night_motiontuning.xml',
